@@ -1,5 +1,5 @@
 <div align="center">
-<img src="docs/meow-hero.svg" width="100%" alt="C++ for physics — Meow Carlo, Bug hunter"/>
+<img src="docs/meow-original.svg" width="100%" alt="C++ for physics — Meow Carlo, Bug hunter"/>
 </div>
 
 # C++ for physics
